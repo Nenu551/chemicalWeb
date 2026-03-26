@@ -1,0 +1,516 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+.productFirst {
+    min-height: 400px;
+    background:
+        linear-gradient(135deg,
+            rgba(25, 35, 120, 0.9),
+            rgba(40, 60, 200, 0.65),
+            rgba(60, 90, 255, 0.8)),
+        url("https://images.unsplash.com/photo-1675093022653-59233299f8ba?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3Nzg4Nzd8MHwxfHNlYXJjaHwxfHxpbmR1c3RyaWFsJTIwcGxhbnQlMjBtYW51ZmFjdHVyaW5nJTIwZmFjaWxpdHl8ZW58MXx8fHwxNzU2NzEwMDUzfDA&ixlib=rb-4.1.0&q=80&w=1080&utm_source=figma&utm_medium=referral");
+    background-position: center;
+    background-size: cover;
+    background-repeat: no-repeat;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    gap: 25px;
+    color: white;
+}
+
+.productFirst h1 p {
+    font-size: clamp(2rem, 5vw, 4rem);
+    font-weight: 900;
+    text-align: center;
+}
+
+.productFirst .color {
+    color: #0d9488;
+}
+
+.productFirst {
+    padding: 1rem;
+    font-size: clamp(0.8rem, 5vw, 1.3rem);
+    font-weight: 100;
+}
+
+.productFirst>p {
+    font-size: clamp(1rem, 5vw, 1.6rem);
+}
+
+.whyChooseUs-main {
+    min-height: 200px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    padding: 2rem;
+    margin-bottom: 2rem;
+}
+
+.whyChooseUs-main h1 {
+    font-size: clamp(1.5rem, 5vw, 2.7rem);
+}
+
+.whyChooseUs-main h1::after {
+    content: '';
+    height: 4px;
+    width: 120px;
+    background-color: #0d9488;
+    display: block;
+    margin: 1rem auto 1.5rem;
+}
+
+.whyChooseUs-main p {
+    max-width: 680px;
+    text-align: center;
+    font-size: clamp(0.8rem, 5vw, 1.2rem);
+    color: rgb(108, 106, 106);
+}
+
+.mainBoxe {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    margin-bottom: 4rem;
+}
+
+@media(max-width:1012px) {
+    .mainBoxe {
+        grid-template-columns: 1fr;
+    }
+}
+
+.mainBoxText {
+    padding: 1.5rem;
+    /* border: 1px solid red; */
+    display: flex;
+    justify-content: center;
+}
+
+.something {
+    border: 1px solid rgb(232, 227, 227);
+    min-height: 95%;
+    padding: 1.5rem;
+    border-radius: 0.8rem;
+}
+
+.something h1 {
+    color: rgb(53, 53, 211);
+    line-height: 1.8;
+    font-size: clamp(1.2rem, 5vw, 1.6rem);
+    margin-bottom: 1rem;
+    display: flex;
+    gap: 0.7rem;
+}
+
+.something h1 i {
+    background-color: #0d9488;
+    color: white;
+    border-radius: 50px;
+    width: 45px;
+    height: 45px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.mainBoxPara {
+    color: rgb(99, 95, 95);
+    font-size: clamp(1rem, 5vw, 1.2rem);
+    text-align: justify;
+    line-height: 1.3;
+    margin-bottom: 1.5rem;
+    max-width: 650px;
+}
+
+.Point {
+    font-size: clamp(1rem, 5vw, 1.1rem);
+    color: rgb(96, 93, 93);
+    line-height: 1.8;
+}
+
+.something i {
+    color: #0d9488;
+}
+
+.mainBoxImg {
+    display: flex;
+    justify-content: center;
+}
+
+.mainBoxImg img {
+    border-radius: 15px;
+    min-width: 650px;
+    max-height: 400px;
+}
+
+.additionalBenefits {
+    background-color: #f8fafc;
+    min-height: 600px;
+    margin-top: 2rem;
+    padding-bottom: 2rem;
+}
+
+.additionalBenefits-heading {
+    text-align: center;
+    padding-top: 4rem;
+}
+
+.additionalBenefits-heading h1 {
+    font-size: 2.8rem;
+    margin-bottom: 1rem;
+}
+
+.additionalBenefits-heading h1::after {
+    content: '';
+    width: 80px;
+    height: 4px;
+    display: block;
+    background-color: #0d9488;
+    margin: 0.8rem auto;
+}
+
+.additionalBenefits-heading p {
+    max-width: 600px;
+    margin: 1.5rem auto;
+    line-height: 1.5;
+    font-size: clamp(0.8rem, 5vw, 1.2rem);
+    color: rgb(95, 92, 92);
+}
+
+.additionalbenefits-cards {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    grid-template-rows: repeat(2, 1fr);
+    padding: 2rem;
+    justify-items: center;
+    gap: 2rem;
+}
+
+.allCards {
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+    align-items: center;
+    border: 1px solid rgb(230, 224, 224);
+    padding: 1.5rem;
+    border-radius: 15px;
+    background-color: white;
+}
+
+.allCards i {
+    color: white;
+    background-color: #0d9488;
+    width: 60px;
+    height: 60px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 2rem;
+    border-radius: 50px;
+}
+
+.additionalBenefits-para1 {
+    color: #1e40af;
+    font-size: 1.3rem;
+}
+
+.additionalBenefits-para2 {
+    max-width: 400px;
+    text-align: center;
+    color: rgb(111, 104, 104);
+    line-height: 1.3;
+    font-size: 1.1rem;
+}
+
+#certificate {
+    min-height: 400px;
+    padding: 2rem;
+    text-align: center;
+}
+
+.certificate-heading h1 {
+    font-size: clamp(1.5rem, 5vw, 2.7rem);
+    padding-top: 2rem;
+    margin-bottom: 1rem;
+}
+
+.certificate-heading h1::after {
+    content: '';
+    width: 80px;
+    height: 4px;
+    margin: 1rem auto;
+    display: block;
+    background-color: #0d9488;
+}
+
+.certificate-heading p {
+    font-size: clamp(0.8rem, 5vw, 1.2rem);
+    color: rgb(116, 109, 109);
+    /* margin-bottom: 3rem; */
+}
+
+.certificate-box {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    align-items: center;
+    gap: 1rem;
+    padding: 3rem;
+}
+
+.certificate-box p {
+    border: 1px solid #0d9488;
+    padding: 0.5rem 1rem;
+    font-weight: 600;
+    line-height: 1.8;
+    border-radius: 5px;
+    color: #0d9488;
+}
+
+.customerReview {
+    background-color: #f8fafc;
+    min-height: 550px;
+    padding: 2rem;
+    /* text-align: center; */
+}
+
+.customerReview-heading {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.customerReview-heading h2 {
+    padding-top: 3rem;
+    font-size: clamp(1.2rem, 5vw, 2.5rem);
+    margin: 0 auto;
+}
+
+.customerReview-heading h2::after {
+    content: '';
+    width: 80px;
+    height: 4px;
+    margin: 1rem auto;
+    display: block;
+    background-color: #0d9488;
+}
+
+.customerReview-heading p {
+    color: rgb(87, 81, 81);
+    margin-top: 1rem;
+    margin-bottom: 3rem;
+    font-size: clamp(1rem, 5vw, 1.3rem);
+}
+
+.customerReview-cards {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 1.5rem;
+}
+
+.customerCard {
+    padding: 2rem 1.5rem;
+    border: 1px solid rgb(231, 221, 221);
+    background-color: white;
+    border-radius: 10px;
+}
+
+.customerCard h2 {
+    display: flex;
+    gap: 0.5rem;
+    align-items: center;
+    color: #0d9488;
+    margin-bottom: 0.5rem;
+}
+
+.customerCard h2 i {
+    font-size: 1.1rem;
+}
+
+.customerCard h2 span {
+    background-color: #c6f3ef;
+    /* opacity: 0.1; */
+    font-size: 0.8rem;
+    padding: 0.3rem;
+    border-radius: 5px;
+}
+
+.cardHeading {
+    color: #1e40af;
+    font-size: clamp(1rem, 5vw, 1.2rem);
+    margin-top: 1rem;
+    margin-bottom: 1.3rem;
+}
+
+.cardContent {
+    font-style: italic;
+    font-size: 1.1rem;
+    color: rgb(91, 86, 86);
+    line-height: 1.5;
+}
+
+.Difference {
+    min-height: 350px;
+    background-color: #2950d0;
+    color: white;
+    text-align: center;
+}
+
+.Difference h2 {
+    font-size: clamp(1.5rem, 5vw, 2.5rem);
+    padding-top: 4.5rem;
+    line-height: 2;
+}
+
+.Difference p {
+    font-size: 1.2rem;
+    line-height: 1.6;
+    max-width: 650px;
+    margin: 0rem auto;
+}
+
+.span {
+    margin-top: 2rem;
+}
+
+.s1 {
+    /* border: 1px solid black; */
+    padding: 0.5rem 1.5rem;
+    margin-right: 1rem;
+    border-radius: 5px;
+    font-size: 1rem;
+}
+
+.span1 {
+    background-color: #0d9488;
+}
+
+.span2 {
+    background-color: white;
+}
+
+.span2:hover {
+    color: #002fcbe8;
+    transform: scale(1.5);
+}
+
+@media (max-width: 992px) {
+
+    /* MAIN BOX */
+    .mainBoxe {
+        grid-template-columns: 1fr;
+    }
+
+    .mainBoxText {
+        text-align: center;
+    }
+
+    .something {
+        width: 100%;
+    }
+
+    /* IMAGE */
+    .mainBoxImg img {
+        width: 100%;
+    }
+
+    /* ADDITIONAL BENEFITS */
+    .additionalbenefits-cards {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    /* CUSTOMER REVIEW */
+    .customerReview-cards {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+}
+
+@media (max-width: 600px) {
+
+    /* HERO */
+    .productFirst {
+        gap: 15px;
+        padding: 1rem;
+        text-align: center;
+    }
+
+    .productFirst h1 {
+        font-size: 1.8rem;
+    }
+
+    /* WHY CHOOSE */
+    .whyChooseUs-main {
+        padding: 1rem;
+    }
+
+    .whyChooseUs-main h1 {
+        font-size: 1.5rem;
+    }
+
+    /* BOX TEXT */
+    .something h1 {
+        font-size: 1.1rem;
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .mainBoxPara {
+        font-size: 0.9rem;
+    }
+
+    .Point {
+        font-size: 0.9rem;
+    }
+
+    /* ADDITIONAL BENEFITS */
+    .additionalBenefits-heading h1 {
+        font-size: 1.8rem;
+    }
+
+    .additionalbenefits-cards {
+        grid-template-columns: 1fr;
+        padding: 1rem;
+    }
+
+    .allCards {
+        width: 100%;
+    }
+
+    /* CERTIFICATE */
+    .certificate-box {
+        padding: 1rem;
+    }
+
+    /* CUSTOMER REVIEW */
+    .customerReview-cards {
+        grid-template-columns: 1fr;
+    }
+
+    .customerCard {
+        padding: 1rem;
+    }
+
+    /* DIFFERENCE SECTION */
+    .Difference h2 {
+        font-size: 1.5rem;
+        padding-top: 2rem;
+    }
+
+    .Difference p {
+        font-size: 1rem;
+        padding: 0 10px;
+    }
+
+    .s1 {
+        display: block;
+        margin: 10px auto;
+    }
+
+}

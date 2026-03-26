@@ -1,0 +1,450 @@
+* {
+    margin: 0;
+    padding: 0;
+}
+
+.img {
+    min-height: 350px;
+    background-color: yellow;
+    background:
+        linear-gradient(135deg,
+            rgba(25, 35, 120, 0.9),
+            rgba(40, 60, 200, 0.65),
+            rgba(60, 90, 255, 0.8)),
+        url("https://images.unsplash.com/photo-1675093022653-59233299f8ba?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3Nzg4Nzd8MHwxfHNlYXJjaHwxfHxpbmR1c3RyaWFsJTIwcGxhbnQlMjBtYW51ZmFjdHVyaW5nJTIwZmFjaWxpdHl8ZW58MXx8fHwxNzU2NzEwMDUzfDA&ixlib=rb-4.1.0&q=80&w=1080&utm_source=figma&utm_medium=referral");
+    background-position: center;
+    background-size: cover;
+    background-repeat: no-repeat;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 35px;
+    text-align: center;
+}
+
+.img h1 {
+    font-size: 75px;
+    color: white;
+    font-weight: 900;
+}
+
+.img .colored1 {
+    color: #0d9488;
+}
+
+.img {
+    font-size: 20px;
+    color: white;
+    word-spacing: 1.6px;
+    letter-spacing: 1.2px;
+}
+
+.second {
+    margin-top: 1.5rem;
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    min-height: 500px;
+    padding: 3rem;
+}
+
+.secondText {
+    display: flex;
+    flex-wrap:wrap;
+    flex-direction: column;
+    /* align-items: center; */
+    justify-content: center;
+    padding: 1rem;
+}
+
+.secondText h2 {
+    color: blue;
+    font-size: 2rem;
+    line-height: 1.8;
+}
+
+.SecondPara1 {
+    font-size: 1.2rem;
+    color: rgb(91, 84, 84);
+    line-height: 1.4;
+    max-width: 650px;
+    margin-bottom: 1rem;
+    margin-top: 1rem;
+}
+
+.SecondPara2 {
+    font-size: 1.2rem;
+    color: rgb(91, 84, 84);
+    line-height: 1.4;
+    max-width: 650px;
+    margin-bottom: 1rem;
+}
+
+.SecondPara3 {
+    font-size: 1.2rem;
+    color: rgb(91, 84, 84);
+    line-height: 1.4;
+    max-width: 650px;
+}
+
+.ImgBox {
+    height: 95%;
+    border: 10px solid #c5eeea;
+    border-radius: 10px;
+    /* background-color: red; */
+}
+
+.ImgBox img {
+    width: 100%;
+    height: 100%;
+    overflow: hidden;
+}
+
+.third {
+    /* width: 100%; */
+    min-height: 250px;
+    margin-top: 70px;
+}
+
+.third .thirdCard {
+    display: grid;
+    grid-template-columns: repeat(2,1fr);
+    padding: 2rem;
+    gap: 2rem;
+    box-sizing: border-box;
+}
+
+.thirdCard .thirdCard1 {
+    border: 1px solid gray;
+    display: flex;
+    flex-wrap:wrap;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 25px;
+    border-radius: 10px;
+}
+
+.thirdCard i {
+    font-size: 25px;
+    /* padding: 25px; */
+    width: 80px;
+    min-height: 80px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-top: 25px;
+    background-color: #0d9488;
+    border-radius: 50%;
+    color: white;
+}
+
+.third h3 {
+    color: blue;
+    font-size: 20px;
+    font-weight: lighter;
+}
+
+.third p {
+    max-width: 87%;
+    color: gray;
+    word-spacing: 1px;
+    line-height: 1.4;
+    letter-spacing: 0.5px;
+    padding-bottom: 10px;
+}
+
+.thirdCard .thirdCard2 {
+    border: 1px solid gray;
+    display: flex;
+    flex-wrap:wrap;
+    flex-direction: column;
+    justify-content: space-around;
+    align-items: center;
+    gap: 25px;
+    border-radius: 10px;
+}
+
+.forth {
+    padding-top: 2rem;
+    padding-bottom: 2rem;
+    min-height: 600px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    gap: 50px;
+}
+
+.forth .forthText {
+    text-align: center;
+}
+
+.forth .forthText h2 {
+    margin-bottom: 20px;
+    font-size: 30px;
+    color: blue;
+    font-weight: bold;
+}
+
+.forth .forthText p {
+    margin: 0 auto;
+    max-width: 700px;
+    font-size: 20px;
+    color: gray;
+    line-height: 1.6;
+}
+
+.forth .forthCard {
+    display: flex;
+    gap: 1rem;
+    flex-wrap:wrap;
+    justify-content: space-around;
+    align-items: flex-start;
+}
+
+.forthC {
+    /* margin: 0.5rem; */
+    display: flex;
+    flex-wrap:wrap;
+    flex-direction: column;
+    justify-content: flex-start;
+    align-items: center;
+    gap: 20px;
+    border: 1px solid rgb(214, 211, 211);
+    border-radius: 10px;
+    max-width: 350px;
+    min-height: 250px;
+
+}
+
+.forthC i {
+    width: 50px;
+    min-height: 50px;
+    display: flex;
+    flex-wrap:wrap;
+    justify-content: center;
+    align-items: center;
+    font-size: 25px;
+    background-color: #0d9488;
+    margin-top: 25px;
+    /* padding: 25px; */
+    border-radius: 50px;
+    color: white;
+}
+
+/* .color{
+    color: white;
+} */
+
+.forth h3 {
+    color: blue;
+    font-size: 20px;
+    font-weight: lighter;
+}
+
+.forthC p {
+    text-align: center;
+    word-spacing: 1.2px;
+    color: gray;
+    letter-spacing: 0.8px;
+    padding-left: 10px;
+    padding-right: 10px;
+}
+
+.forthC:hover {
+    box-shadow: 2px 2px 2px rgb(218, 215, 215);
+}
+
+.fifth {
+    min-height: 280px;
+    background-color: #1e40af;
+    color: white;
+    display: flex;
+    flex-wrap:wrap;
+    flex-direction: column;
+    justify-content: center;
+    gap: 25px;
+}
+
+.fifth .fifthText {
+    text-align: center;
+}
+
+.fifth .fifthText h2 {
+    font-size: 30px;
+    padding-bottom: 20px;
+}
+
+.fifth .fifthText p {
+    font-size: 20px;
+    color: rgb(229, 226, 226);
+}
+
+.fifthAch {
+    display: flex;
+    flex-wrap:wrap;
+    justify-content: space-around;
+    margin: 25px;
+}
+
+.fifthAch .fifthAch1 {
+    text-align: center;
+}
+
+.fifthAch .fifthAch1 :nth-child(1) {
+    font-size: 35px;
+    padding: 5px;
+    color: #0d9488;
+    font-weight: bolder;
+}
+
+.fifthAch .fifthAch1 :nth-child(2) {
+    color: rgb(232, 227, 227);
+}
+
+.sixth {
+    min-height: 350px;
+    flex-wrap:wrap;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    /* width: 100%; */
+}
+
+.sixthText {
+    text-align: center;
+}
+
+.sixthText h2 {
+    font-size: 30px;
+    color: #1e40af;
+}
+
+.sixthText p {
+    /* width: 60%; */
+    margin: 15px auto;
+    color: rgb(125, 122, 122);
+    font-size: 20px;
+    line-height: 1.3;
+}
+
+@media (max-width: 992px){
+
+    /* HERO SECTION */
+    .img h1{
+        font-size: 50px;
+    }
+
+    .img{
+        padding: 1rem;
+    }
+
+    /* SECOND SECTION */
+    .second{
+        grid-template-columns: 1fr;
+        padding: 2rem;
+        gap: 2rem;
+    }
+
+    .ImgBox{
+        height: 300px;
+    }
+
+    /* THIRD SECTION */
+    .third .thirdCard{
+        grid-template-columns: 1fr;
+    }
+
+    /* FORTH SECTION */
+    .forth .forthCard{
+        justify-content: center;
+        gap: 20px;
+    }
+
+    /* FIFTH SECTION */
+    .fifthAch{
+        gap: 20px;
+    }
+
+}
+
+@media (max-width: 600px){
+
+    /* HERO */
+    .img h1{
+        font-size: 30px;
+    }
+
+    .img{
+        font-size: 16px;
+        padding: 1rem;
+        gap: 20px;
+    }
+
+    /* SECOND */
+    .second{
+        padding: 1rem;
+    }
+
+    .secondText h2{
+        font-size: 1.5rem;
+    }
+
+    .SecondPara1,
+    .SecondPara2,
+    .SecondPara3{
+        font-size: 1rem;
+    }
+
+    /* THIRD */
+    .third{
+        margin-top: 30px;
+    }
+
+    .thirdCard .thirdCard1,
+    .thirdCard .thirdCard2{
+        padding: 10px;
+    }
+
+    .third p{
+        font-size: 0.95rem;
+    }
+
+    /* FORTH */
+    .forth .forthText h2{
+        font-size: 22px;
+    }
+
+    .forth .forthText p{
+        font-size: 16px;
+    }
+
+    .forthC{
+        max-width: 100%;
+    }
+
+    /* FIFTH */
+    .fifth .fifthText h2{
+        font-size: 22px;
+    }
+
+    .fifth .fifthText p{
+        font-size: 16px;
+    }
+
+    .fifthAch{
+        flex-direction: column;
+        align-items: center;
+    }
+
+    /* SIXTH */
+    .sixthText h2{
+        font-size: 22px;
+    }
+
+    .sixthText p{
+        font-size: 16px;
+        padding: 0 10px;
+    }
+
+}
